@@ -29,10 +29,11 @@ const PROJECTS = [
   { name: 'XStream Service', kind: 'Frontend · React', tags: ['TypeScript', 'Frontend', 'React'], repo: 'https://github.com/4awel/XStream-service', live: 'https://xstream-app.netlify.app/' },
   { name: 'XStream Backend', kind: 'Backend · NestJS · MediaMTX', tags: ['TypeScript', 'NestJS', 'REST API', 'PostgreSQL', 'MediaMTX'], repo: 'https://github.com/4awel/XStream-service-backend' },
   { name: 'Profile Test NestJS', kind: 'Backend · NestJS', tags: ['NestJS', 'TypeScript'], repo: 'https://github.com/4awel/profile-test-nestjs', live: 'https://digital-card-api-76yi.onrender.com/graphql' },
+  { name: 'LLM service', kind: 'Backend · FastAPI', tags: ['Python', 'FastAPI', 'LLM'], repo: 'https://github.com/4awel/rag-llm-python' },
 ];
 
 const STAT_VALUES = [
-  { value: 3.75, suffix: '+', decimals: 1 },
+  { value: 2.3, suffix: '+', decimals: 1 },
   { value: 4, suffix: '×' },
   { value: 5, suffix: '' },
   { value: 15, suffix: '%' },
@@ -42,7 +43,7 @@ const ICONS = ['arch', 'bolt', 'bot', 'coin', 'repeat', 'cloud', 'shield', 'book
 
 const STACK_ITEMS = [
   ['TypeScript', 'Next.js', 'Nuxt', 'Redux Toolkit', 'Pinia', 'Tailwind', 'Bootstrap 5', 'Socket.IO', 'Figma'],
-  ['Node.js', 'NestJS', 'Python + FastAPI', 'REST + Swagger', 'GraphQL + Apollo'],
+  ['Node.js', 'NestJS', 'Python + FastAPI', 'REST + Swagger', 'GraphQL + Apollo', 'Express.js'],
   ['PostgreSQL + Prisma', 'MongoDB + Mongoose', 'Redis', 'Milvus', 'S3'],
   ['Docker', 'Kubernetes', 'Apache Kafka', 'Nginx', 'CI/CD'],
   ['Claude Code', 'GPT', 'Gemini'],
@@ -310,7 +311,7 @@ export default function App() {
           <div className="cta center">
             <a className="btn primary" href="https://t.me/ogChawel" target="_blank" rel="noreferrer">Telegram @ogChawel</a>
             <a className="btn" href="mailto:denisshadrin67@gmail.com">denisshadrin67@gmail.com</a>
-            <a className="btn" href="tel:+66949798317">+66 94 979 8317</a>
+            <a className="btn" href="tel:+79186867862">+7 918 686 78 62</a>
           </div>
         </div>
         <footer>© {new Date().getFullYear()} {t.contact.footer}</footer>
